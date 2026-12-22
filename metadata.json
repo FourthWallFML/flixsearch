@@ -1,0 +1,6 @@
+{
+  "name": "FlixIndex",
+  "description": "Advanced Netflix catalog browser with simultaneous multi-filtering and sorting by year, language, actors, genres, and ratings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
